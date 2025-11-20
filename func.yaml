@@ -1,0 +1,13 @@
+# $schema: https://raw.githubusercontent.com/knative/func/c9d4c54d/schema/func_yaml-schema.json
+# yaml-language-server: $schema=https://raw.githubusercontent.com/knative/func/c9d4c54d/schema/func_yaml-schema.json
+specVersion: 0.36.0
+name: hello
+runtime: go
+registry: localhost:5000
+namespace: default
+created: 2025-11-19T12:22:34.608665331-06:00
+build:
+  builder: s2i
+deploy:
+  namespace: default
+  image: localhost:5000/hello
